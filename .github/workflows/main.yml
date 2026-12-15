@@ -1,11 +1,17 @@
 Name: CI/CD Pipeline
-on:[push]
+name: My CI Pipeline
+
+on:
+  push:
+
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
-      -uses: actions/checkout@v2
-      -run: echo"CI/CD Pipeline Sucessfully Completed.""
+      - uses: actions/checkout@v4
+
+      - run: echo "CI CD Successful"
 
     
       
